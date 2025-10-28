@@ -1,6 +1,6 @@
 # Práctica Maven MVC con Base de Datos
 
-Este repositorio es una práctica de arquitectura MVC en Java (Swing) usando Maven y una base de datos. Fue realizado por Juan Sebastián Almendra y Sebastián Abadía.
+Este repositorio es una práctica de arquitectura MVC en Java (Swing) usando Maven y una base de datos. Fue realizado por Juan Sebastián Almendra
 
 ## Resumen
 
